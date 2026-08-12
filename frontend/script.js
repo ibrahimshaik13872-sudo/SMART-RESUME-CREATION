@@ -101,7 +101,7 @@ document.addEventListener("DOMContentLoaded", function () {
         const formData = new FormData();
         formData.append("resume", resumeFile.files[0]);
 
-        response = await fetch("https://resume-ai-backend-za1d.onrender.com/api/parse-pdf", {
+        response = await fetch("https://resume-ai-backend-za1d.onrender.com/api/analyze-pdf", {
           method: "POST",
           body: formData
         });
