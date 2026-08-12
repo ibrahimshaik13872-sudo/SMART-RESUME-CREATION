@@ -101,13 +101,13 @@ document.addEventListener("DOMContentLoaded", function () {
         const formData = new FormData();
         formData.append("resume", resumeFile.files[0]);
 
-        response = await fetch("http://localhost:5000/api/analyze-pdf", {
+        response = await fetch("https://resume-ai-backend-za1d.onrender.com/api/parse-pdf", {
           method: "POST",
           body: formData
         });
       } else {
         // Otherwise, analyze pasted text.
-        response = await fetch("http://localhost:5000/api/analyze-resume", {
+        response = await fetch("https://resume-ai-backend-za1d.onrender.com/api/analyze-resume", {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
