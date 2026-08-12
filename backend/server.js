@@ -4,7 +4,7 @@ const multer = require("multer");
 const pdf = require("pdf-parse");
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
 app.use(cors());
 app.use(express.json());
@@ -47,20 +47,9 @@ function analyzeResume(resumeText) {
   }
 
   const keywords = [
-    "html",
-    "css",
-    "javascript",
-    "react",
-    "node.js",
-    "node",
-    "python",
-    "java",
-    "sql",
-    "mongodb",
-    "communication",
-    "teamwork",
-    "leadership",
-    "problem solving"
+    "html", "css", "javascript", "react", "node.js",
+    "node", "python", "java", "sql", "mongodb",
+    "communication", "teamwork", "leadership", "problem solving"
   ];
 
   keywords.forEach(function (keyword) {
@@ -73,7 +62,7 @@ function analyzeResume(resumeText) {
   if (text.length >= 300) {
     score += 10;
   } else {
-    suggestions.push("Add more details about your roles, projects, and achievements.");
+    suggestions.push("Add more details about roles, projects, and achievements.");
   }
 
   if (text.length >= 700) {
@@ -89,9 +78,7 @@ function analyzeResume(resumeText) {
   score = Math.min(score, 100);
 
   if (suggestions.length === 0) {
-    suggestions.push(
-      "Great work! Tailor keywords to the specific job description before applying."
-    );
+    suggestions.push("Great work! Tailor keywords to the job description before applying.");
   }
 
   return {
