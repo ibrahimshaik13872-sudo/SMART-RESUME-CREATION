@@ -1,0 +1,401 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ResumeAI | Resume Builder & ATS Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="navbar container">
+      <a href="#home" class="logo">Resume<span>AI</span></a>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#builder">Resume Builder</a></li>
+        <li><a href="#analyzer">Resume Analyzer</a></li>
+        <li><a href="#templates">Templates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <a href="#builder" class="btn btn-primary nav-button">Get Started</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <p class="tag">SMART RESUME CREATION</p>
+          <h1>Build a Professional Resume That Gets You Hired</h1>
+          <p class="hero-description">
+            Create an ATS-friendly resume, choose a professional template, and
+            receive useful suggestions to make your application stronger.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#builder" class="btn btn-primary">Build Resume</a>
+            <a href="#analyzer" class="btn btn-outline">Analyze Resume</a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <strong>10K+</strong>
+              <span>Resumes Created</span>
+            </div>
+            <div>
+              <strong>85%</strong>
+              <span>ATS-Friendly Score</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-resume-card">
+          <div class="resume-top">
+            <div class="profile-circle">JD</div>
+            <div>
+              <h3>John Doe</h3>
+              <p>Software Developer</p>
+            </div>
+          </div>
+
+          <div class="resume-line long"></div>
+          <div class="resume-line medium"></div>
+
+          <h4>EXPERIENCE</h4>
+          <div class="resume-line long"></div>
+          <div class="resume-line medium"></div>
+          <div class="resume-line short"></div>
+
+          <h4>SKILLS</h4>
+          <div class="skill-tags">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>Java</span>
+            <span>SQL</span>
+          </div>
+
+          <div class="score-badge">
+            <strong>82%</strong>
+            <span>ATS Score</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Builder -->
+    <section class="section builder-section" id="builder">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">RESUME BUILDER</p>
+          <h2>Create Your Professional Resume</h2>
+          <p>Fill in your details and preview a polished resume layout.</p>
+        </div>
+
+        <div class="builder-layout">
+          <form class="resume-form">
+            <div class="form-heading">
+              <h3>Personal Information</h3>
+              <p>Enter your details below.</p>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" placeholder="e.g. John Doe">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="e.g. john@email.com">
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="+91 98765 43210">
+              </div>
+
+              <div class="form-group">
+                <label for="address">Address</label>
+                <input type="text" id="address" placeholder="City, State, Country">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="summary">Professional Summary</label>
+              <textarea id="summary" rows="4" placeholder="Write a brief professional summary..."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="experience">Work Experience</label>
+              <textarea id="experience" rows="4" placeholder="Job title, company name, responsibilities and achievements..."></textarea>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="education">Education</label>
+                <textarea id="education" rows="3" placeholder="Degree, college, year..."></textarea>
+              </div>
+
+              <div class="form-group">
+                <label for="skills">Skills</label>
+                <textarea id="skills" rows="3" placeholder="HTML, CSS, Java, Communication..."></textarea>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="certifications">Certifications</label>
+                <input type="text" id="certifications" placeholder="e.g. Google Data Analytics">
+              </div>
+
+              <div class="form-group">
+                <label for="projects">Projects</label>
+                <input type="text" id="projects" placeholder="e.g. Portfolio Website">
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-primary">Export Resume</button>
+          </form>
+
+          <aside class="resume-preview">
+            <div class="preview-header">
+              <h3>Resume Preview</h3>
+              <span>Live Preview</span>
+            </div>
+
+            <article class="preview-paper">
+              <div class="preview-name">
+                <h2>John Doe</h2>
+                <p>Software Developer</p>
+                <small>john@email.com · +91 98765 43210 · India</small>
+              </div>
+
+              <div class="preview-section">
+                <h4>PROFESSIONAL SUMMARY</h4>
+                <p>
+                  Detail-oriented software developer with strong problem-solving
+                  skills and experience building user-friendly web applications.
+                </p>
+              </div>
+
+              <div class="preview-section">
+                <h4>EXPERIENCE</h4>
+                <h5>Frontend Developer</h5>
+                <span>ABC Technologies | 2023 - Present</span>
+                <p>Developed responsive websites and improved user experience.</p>
+              </div>
+
+              <div class="preview-section">
+                <h4>EDUCATION</h4>
+                <h5>Bachelor of Computer Science</h5>
+                <span>XYZ University | 2020 - 2023</span>
+              </div>
+
+              <div class="preview-section">
+                <h4>SKILLS</h4>
+                <p>HTML, CSS, JavaScript, Java, SQL, Teamwork</p>
+              </div>
+            </article>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATS Analyzer -->
+    <section class="section analyzer-section" id="analyzer">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">ATS RESUME ANALYZER</p>
+          <h2>Check Your Resume Score</h2>
+          <p>Upload or paste your resume to view a sample ATS compatibility report.</p>
+        </div>
+
+        <div class="analyzer-layout">
+          <div class="analyze-input">
+            <div class="upload-box">
+              <div class="upload-icon">↑</div>
+              <h3>Upload your Resume</h3>
+              <p>Upload your Resume (PDF or DOCX)</p>
+              <label for="resume-file" class="btn btn-outline">Choose File</label>
+              <input type="file" id="resume-file" accept=".pdf,.doc,.docx">
+            </div>
+
+            <p class="or-text">OR PASTE RESUME CONTENT</p>
+
+            <label for="resume-text" class="text-label">Resume Content</label>
+            <textarea id="resume-text" rows="7" placeholder="Paste your resume content here..."></textarea>
+
+            <button type="button" class="btn btn-primary full-button">Analyze Resume</button>
+          </div>
+
+          <div class="analysis-report">
+            <div class="ats-score-card">
+              <p>Your Estimated ATS Score</p>
+              <div class="score-circle">
+                <strong>82</strong>
+                <span>/100</span>
+              </div>
+              <h3>Great Resume!</h3>
+              <p>Your resume is well structured, but a few changes can improve it.</p>
+            </div>
+
+            <div class="score-details">
+              <h3>Score Breakdown</h3>
+
+              <div class="progress-item">
+                <div><span>Keywords Match</span><strong>80%</strong></div>
+                <div class="progress-bar"><span style="width: 80%;"></span></div>
+              </div>
+
+              <div class="progress-item">
+                <div><span>Formatting</span><strong>90%</strong></div>
+                <div class="progress-bar"><span style="width: 90%;"></span></div>
+              </div>
+
+              <div class="progress-item">
+                <div><span>Content Quality</span><strong>75%</strong></div>
+                <div class="progress-bar"><span style="width: 75%;"></span></div>
+              </div>
+
+              <div class="progress-item">
+                <div><span>Readability</span><strong>85%</strong></div>
+                <div class="progress-bar"><span style="width: 85%;"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="suggestions-card">
+          <h3>Recommended Improvements</h3>
+          <div class="suggestion-grid">
+            <div class="suggestion">
+              <span>✓</span>
+              <p>Add relevant skills from the job description.</p>
+            </div>
+            <div class="suggestion">
+              <span>✓</span>
+              <p>Use strong action verbs such as developed, managed, and improved.</p>
+            </div>
+            <div class="suggestion">
+              <span>✓</span>
+              <p>Add measurable achievements with numbers and percentages.</p>
+            </div>
+            <div class="suggestion">
+              <span>✓</span>
+              <p>Use standard headings: Experience, Education, and Skills.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Templates -->
+    <section class="section templates-section" id="templates">
+      <div class="container">
+        <div class="section-heading">
+          <p class="tag">RESUME TEMPLATES</p>
+          <h2>Choose a Professional Template</h2>
+          <p>Select a clean and ATS-friendly template for your resume.</p>
+        </div>
+
+        <div class="template-grid">
+          <article class="template-card">
+            <div class="template-preview modern-template">
+              <div class="template-sidebar"></div>
+              <div class="template-content">
+                <div class="mock-line dark wide"></div>
+                <div class="mock-line blue medium"></div>
+                <div class="mock-line light wide"></div>
+                <div class="mock-line light wide"></div>
+                <div class="mock-line dark medium"></div>
+                <div class="mock-line light wide"></div>
+              </div>
+            </div>
+            <h3>Modern Professional</h3>
+            <p>Clean design with a polished modern layout.</p>
+            <a href="#builder" class="btn btn-outline">Use Template</a>
+          </article>
+
+          <article class="template-card">
+            <div class="template-preview minimal-template">
+              <div class="mock-line dark wide"></div>
+              <div class="mock-line light medium"></div>
+              <hr>
+              <div class="mock-line dark medium"></div>
+              <div class="mock-line light wide"></div>
+              <div class="mock-line light wide"></div>
+              <div class="mock-line dark medium"></div>
+              <div class="mock-line light wide"></div>
+            </div>
+            <h3>Minimal Clean</h3>
+            <p>A simple layout focused on readability.</p>
+            <a href="#builder" class="btn btn-outline">Use Template</a>
+          </article>
+
+          <article class="template-card">
+            <div class="template-preview creative-template">
+              <div class="creative-header"></div>
+              <div class="mock-line dark wide"></div>
+              <div class="mock-line light wide"></div>
+              <div class="mock-line blue medium"></div>
+              <div class="mock-line light wide"></div>
+              <div class="mock-line light medium"></div>
+            </div>
+            <h3>Creative Executive</h3>
+            <p>A bold and elegant design for professionals.</p>
+            <a href="#builder" class="btn btn-outline">Use Template</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <a href="#home" class="logo">Resume<span>AI</span></a>
+        <p>Build better resumes and improve your chances of getting hired.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#home">Home</a>
+        <a href="#builder">Resume Builder</a>
+        <a href="#analyzer">ATS Analyzer</a>
+        <a href="#templates">Templates</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="mailto:hello@resumeai.com">hello@resumeai.com</a>
+        <p>+91 98765 43210</p>
+        <p>India</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Follow Us</h4>
+        <div class="social-links">
+          <a href="#">in</a>
+          <a href="#">f</a>
+          <a href="#">ig</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 ResumeAI. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
